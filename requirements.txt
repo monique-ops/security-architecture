@@ -2,31 +2,31 @@
 # ⚠️ SECURITY ISSUE: These packages are VERY outdated and have known vulnerabilities!
 
 # Web Framework (extremely old version with CVEs)
-flask==0.12.2
+flask==2.2.5
 
 # HTTP Library (2014 version - ancient!)
-requests==2.6.0
+requests==2.32.4
 
 # YAML Parser (known vulnerability CVE-2017-18342)
-pyyaml==3.12
+pyyaml==5.4
 
 # SQL Database (old version with security issues)
 sqlalchemy==1.0.0
 
 # Crypto Library (outdated)
-cryptography==2.0
+cryptography==44.0.1
 
 # JWT Library (old version)
-pyjwt==1.5.0
+pyjwt==2.4.0
 
 # Template Engine (old Jinja2)
-jinja2==2.8
+jinja2==3.1.6
 
 # URL Parsing (vulnerable version)
-urllib3==1.21
+urllib3==2.5.0
 
 # XML Parser (vulnerable to XXE attacks)
-lxml==3.5.0
+lxml==4.9.1
 
 # Password Hashing (old version)
 bcrypt==3.1.0
@@ -35,7 +35,7 @@ bcrypt==3.1.0
 redis==2.10.5
 
 # Celery (old version)
-celery==3.1.25
+celery==5.2.2
 
 # Serialization (insecure pickle usage)
 pickle-mixin==1.0.2
@@ -47,10 +47,10 @@ python-dateutil==2.6.0
 python-dotenv==0.7.1
 
 # HTTP Client
-httplib2==0.10.3
+httplib2==0.19.0
 
 # JSON Web Tokens
-authlib==0.10
+authlib==1.6.5
 
 # Database Driver
 psycopg2==2.7.1
